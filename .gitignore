@@ -2,3 +2,5 @@ venv
 book.fb2
 prompt.md
 __pycache__
+.ruff_cache
+*.fb2
